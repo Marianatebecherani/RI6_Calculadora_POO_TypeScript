@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    /* Type Checking */
+    "strict": true,                                    // Melhora a qualidade do código POO
+    "noImplicitAny": true,                             // Garante tipagem explícita
+    "strictNullChecks": true,
+    
+    /* Modules (Configuração Essencial) */
+    "module": "NodeNext",                              // Usa a resolução de módulo moderna do Node.js
+    "moduleResolution": "NodeNext",                    // Compatível com ES Modules
+    "target": "ES2022",                                // Gera código JavaScript moderno e limpo
+    
+    /* Emit */
+    "outDir": "./out",                                // Muda o diretório de saída para 'dist/' (Mais comum que 'out/')
+    "rootDir": "./src",                                // Diretório de entrada onde estão os arquivos .ts
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true                               
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules"]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "calculadora-polimorfica",
+  "version": "0.0.1",
+  "description": "Calculadora feita em TypeScript, utilizando princípios do paradigma de programação orientada à objetos (RI 6).",
+  "main": "dist/main.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && node dist/main.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^16.7.10",
+    "typescript": "^5.3.3" 
+  }
+}
